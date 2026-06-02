@@ -2,6 +2,9 @@
 
 A production-ready **Next.js 15 + TypeScript + Tailwind CSS** starter template built by Bbettr Agency. Use it as the foundation for new client websites so every project ships fast, SEO-optimized, mobile-first, and Vercel-ready from day one.
 
+**🌐 Live demo:** [bbettr-starter-template.vercel.app](https://bbettr-starter-template.vercel.app)
+**📦 Repository:** [github.com/bbettr-agency/bbettr-starter-template](https://github.com/bbettr-agency/bbettr-starter-template)
+
 ## ✨ Features
 
 - **Next.js 15** App Router with React 19 Server Components
@@ -86,7 +89,7 @@ This repo is designed to be cloned and rebranded quickly. There are two common w
 
 ```bash
 # 1. Clone the template into a new project folder
-git clone <this-template-repo-url> my-client-site
+git clone https://github.com/bbettr-agency/bbettr-starter-template.git my-client-site
 cd my-client-site
 
 # 2. Start a fresh Git history for the client
